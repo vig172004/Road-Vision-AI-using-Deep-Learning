@@ -115,3 +115,7 @@ training/dataset/rddJapanIndiaFiltered/Japan/*
 !training/dataset/rddJapanIndiaFiltered/rdd_JapanIndia.yaml
 training/runs/
 training/wandb/
+training/yolov8n.pt training/yolov8s.pt
+*.Zone.Identifier
+training/yolov8n.pt training/yolov8s.pt
+*.Zone.Identifier
